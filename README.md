@@ -3,8 +3,6 @@
 Política de marcha para **ChaskiBot**, un bípedo de 12 servos (46 cm, 1.6 kg), entrenada con
 aprendizaje por refuerzo en simulación y ejecutada a bordo en una Raspberry Pi 5.
 
-Este repositorio contiene **solo la política** (`policy.onnx`). El diseño mecánico y el modelo
-de simulación del robot no se publican.
 
 ## Videos
 
